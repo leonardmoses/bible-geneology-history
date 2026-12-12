@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genealogy - Adam to Jesus</title>
+<meta name="claude:search" content="A top-to-bottom genealogy page listing every generation from Adam to Jesus on one continuous timeline line. Three eras (Adam to Noah, Shem to Terah, Abraham to David) run in a single column, then the line forks into two side-by-side columns: the royal throne line through Solomon and the other line through Nathan. Kings, omitted names, likely gaps and names shared by both lines are marked. A family tree or ancestry timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#1b1b1f,#ecebe6);--mute:light-dark(#5e5d66,#a6a5ac);--line:light-dark(#dedad2,#34373d);--soft:light-dark(#f4f3f0,#1d1f23);
+--e1:light-dark(#2c5a80,#8cbbe0);--e1b:light-dark(#e7eff6,#1b2733);--e2:light-dark(#8a5e0e,#e0b45e);--e2b:light-dark(#f7efdd,#2b2416);--e3:light-dark(#57468a,#b6a8e6);--e3b:light-dark(#eeeaf7,#221f31);
+--roy:light-dark(#6a1b9a,#cf9cf2);--royb:light-dark(#f2e7f9,#281a33);--dot:light-dark(#d4a514,#f2c63c);--mar:light-dark(#2f6aa3,#a9cdf2);--marb:light-dark(#eef5fc,#172331);--gold:light-dark(#9a7206,#e8c45a);--goldb:light-dark(#fbf1cf,#332a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:auto}.narrow{max-width:640px;margin:auto}
+.lede{color:var(--mute);max-width:66ch;margin:.6em 0 0}
+.scroll{overflow-x:auto}html{scroll-padding-top:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header h1{font-size:clamp(34px,5vw,52px)}
+.strip{margin-top:28px;display:grid;gap:6px}
+.row{display:flex;gap:6px;height:46px}
+.seg{border-radius:6px;padding:4px 10px;display:flex;flex-direction:column;justify-content:center;font-size:13px;line-height:1.2;overflow:hidden;white-space:nowrap;text-decoration:none}
+.seg b{font-size:14px}
+.split{display:grid;grid-template-columns:30fr 41fr;gap:6px}
+.e1{background:var(--e1b);color:var(--e1)}.e2{background:var(--e2b);color:var(--e2)}.e3{background:var(--e3b);color:var(--e3)}.roy{background:var(--royb);color:var(--roy)}.mar{background:var(--marb);color:var(--mar)}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.refs-h{margin:16px 0 6px;font-size:14px;font-weight:700;color:var(--mute)}
+.refs{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.refs li{font-size:14px;padding:3px 10px;border-radius:6px;background:var(--soft)}
+nav{display:flex;gap:8px;margin-top:22px}
+nav a{flex:none;padding:10px 14px;border-radius:22px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a:focus-visible,nav a:hover{border-color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mute);margin-top:18px;align-items:center}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px;background:var(--gold)}
+</style>
+<header class="band"><div class="wrap">
+<h1>Genealogy - Adam to Jesus</h1>
+<p class="refs-h">Biblical texts</p><ul class="refs"><li>Genesis 5</li><li>Genesis 10:8–25</li><li>Genesis 11:1–26</li><li>Genesis 46:12</li><li>Exodus 6:16–23</li><li>Exodus 12:40</li><li>Numbers 1:7</li><li>Ruth 4:13–22</li><li>1 Samuel 16–17</li><li>1 Kings 6:1</li><li>2 Kings 8–25</li><li>1 Chronicles 3</li><li>2 Chronicles 21–24</li><li>Jeremiah 22:30</li><li>Haggai 2:23</li><li>Matthew 1:1–17</li><li>Luke 3:23–38</li></ul>
+<nav class="scroll" aria-label="Sections"><a href="#adam-noah">Adam to Noah</a><a href="#shem-terah">Shem to Terah</a><a href="#abraham-david">Abraham to David</a><a href="#two-lines">Two lines to Jesus</a></nav>
+</div></header>
+
+<div class="bar"><div class="wrap">
+<span class="pre"><button type="button" id="v-names">Names only</button><button type="button" id="v-all">Show all</button></span>
+<label><input type="checkbox" id="t-desc" checked>Descriptions</label>
+<label><input type="checkbox" id="t-sync" checked>Same-generation labels</label>
+<label><input type="checkbox" id="t-tags" checked>Tags</label>
+<label><input type="checkbox" id="t-notes" checked>Notes</label>
+<label><input type="checkbox" id="t-evt" checked>Events</label>
+<span class="pre"><button type="button" id="x-open">Expand notes</button><button type="button" id="x-close">Collapse notes</button></span>
+</div></div>
+
+<style>
+.era{border-top:1px solid var(--line)}
+.era h2{font-size:clamp(26px,3.4vw,36px);color:var(--c)}
+.src{color:var(--mute);font-size:14px;margin:.4em 0 0}
+#adam-noah{--c:var(--e1);--cb:var(--e1b)}#shem-terah{--c:var(--e2);--cb:var(--e2b)}#abraham-david{--c:var(--e3);--cb:var(--e3b)}
+#jos{--c:var(--roy);--cb:var(--royb)}#mar{--c:var(--mar);--cb:var(--marb)}
+.list{list-style:none;margin:18px 0 0 10px;padding:0 0 0 18px;border-left:2px solid var(--c)}
+.list li{position:relative;padding:5px 0 5px 10px}
+.list li::before{content:"";position:absolute;left:-25px;top:13px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--c)}
+.list li.king::before{background:var(--dot);border-color:var(--dot);box-shadow:0 0 0 2px light-dark(#fff3c4,#4a3a0c)}
+.list li.key::before{background:var(--c)}
+.list li.om b{font-style:italic}.list li.om::before{outline:2px dashed var(--roy);outline-offset:2px}
+.list b{font-size:17px}
+.list .n{font-size:12px;color:var(--mute);margin-right:6px;font-variant-numeric:tabular-nums}
+.note{display:block;font-size:13px;color:var(--mute);line-height:1.35}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:20px;padding:0 8px;margin-left:6px;vertical-align:2px}
+.legend .tag{margin-left:0}
+.tk{background:var(--goldb);color:var(--gold)}.tb{background:var(--e3b);color:var(--e3)}.to{background:var(--royb);color:var(--roy)}.tq{background:light-dark(#ecebe7,#2a2c31);color:var(--mute)}.tr{background:var(--ink);color:var(--bg)}
+.list li.fn{margin:6px 0 6px -4px;padding:8px 12px;border-left:3px dotted var(--mute);background:var(--soft);border-radius:0 8px 8px 0}
+.list li.fn::before{display:none}.list li.fn b{font-size:15px;font-style:italic}
+.list li.end{padding:12px;margin:10px 0 10px -30px;border-radius:8px;background:var(--ink);color:var(--bg)}
+.list li.end::before{display:none}
+.list li.end b{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:20px}
+.list li.end span{display:block;font-size:13px;line-height:1.4;margin-top:4px;opacity:.85}
+.sync{display:inline-block;margin-top:4px;font-size:13px;line-height:1.35;padding:2px 9px;border-radius:6px;background:var(--e2b);color:var(--e2)}.sync b{font-size:13px}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.bar label{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-weight:600;cursor:pointer}
+.bar input{appearance:none;width:38px;height:22px;border-radius:11px;background:var(--line);position:relative;margin:0;cursor:pointer;transition:background .15s}
+.bar input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s}
+.bar input:checked{background:var(--roy)}.bar input:checked::after{left:19px}
+.bar input:focus-visible,.bar button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.bar .pre{display:flex;gap:6px}
+.bar button{font:600 14px "Source Sans 3",sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.bar button:hover{border-color:var(--ink)}
+.list li.fn{padding:0}
+.list li.fn summary,.list li.end summary{cursor:pointer;padding:8px 12px;min-height:40px;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.list li.fn summary::-webkit-details-marker,.list li.end summary::-webkit-details-marker{display:none}
+.list li.fn summary::before,.list li.end summary::before{content:"▸";font-size:13px;margin-right:4px;transition:transform .15s}
+.list li details[open] summary::before{transform:rotate(90deg)}
+.list li.fn p{margin:0;padding:0 12px 10px 28px;font-size:13px;line-height:1.45;color:var(--mute)}
+.list li.end{padding:0}
+.list li.end p{margin:0;padding:0 12px 12px 28px;font-size:13px;line-height:1.45;opacity:.85}
+.te{background:var(--bg);color:var(--ink)}
+body.no-desc .list .note,body.no-sync .list .sync,body.no-tags .list .tag,body.no-notes .list li.fn{display:none}
+.list{margin-left:70px}
+.yr{position:absolute;right:calc(100% + 30px);top:6px;font-size:13px;font-weight:600;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.list li.fn .yr,.list li.end .yr{top:10px}.list li.end .yr{color:var(--ink);right:calc(100% + 0px)}
+.col{display:flex;flex-direction:column}
+.col .list{flex:1;display:flex;flex-direction:column;justify-content:space-between;margin-left:54px}
+@media(max-width:600px){.col .list{margin-left:44px}.col .list b{font-size:15px}.list{margin-left:56px}}
+.list li.evt{margin:12px 0 12px -30px;padding:10px 12px 10px 30px;background:linear-gradient(90deg,light-dark(rgba(27,27,31,.07),rgba(236,235,230,.08)),transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.list li.evt::before{left:4px;top:14px;width:12px;height:12px;border-radius:2px;transform:rotate(45deg);background:var(--ink);border:0}
+.list li.evt .yr{right:calc(100% + 0px);top:11px;color:var(--ink)}
+.et{font-family:Marcellus,Georgia,serif;font-size:19px;line-height:1.2}
+.ed{font-weight:700;font-size:14px;margin-left:8px;color:var(--mute)}
+body.no-evt .list li.evt{display:none}
+.next{margin:14px 0 0 3px;font-size:14px;color:var(--mute)}
+.next::before{content:"↓ ";color:var(--c);font-weight:700}
+</style>
+<section class="band era" id="adam-noah"><div class="narrow">
+<h2>Adam to Noah: the first 10 patriarchs</h2>
+<p class="src">Genesis 5 · Before the Flood · Luke 3:36–38</p>
+<ol class="list" id="l1"></ol>
+<p class="next">Continues with Noah's son Shem</p>
+</div></section>
+
+<section class="band era" id="shem-terah"><div class="narrow">
+<h2>Shem to Terah</h2>
+<p class="src">Genesis 11:10–26 · After the Flood · Luke 3:34–36</p>
+<ol class="list" id="l2"></ol>
+<p class="next">Continues with Terah's son Abraham</p>
+</div></section>
+
+<section class="band era" id="abraham-david"><div class="narrow">
+<h2>Abraham to David</h2>
+<p class="src">Matthew 1:2–6 · Luke 3:31–34 · Ruth 4:18–22</p>
+<ol class="list" id="l3"></ol>
+<p class="next">The line splits through two of David's sons with Bathsheba</p>
+</div></section>
+
+<style>
+#two-lines h2{font-size:clamp(26px,3.4vw,36px)}
+.fork{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,3vw,40px);margin-top:22px}
+.col h3{font-size:clamp(20px,2.6vw,28px);padding:12px 14px;border-radius:8px;background:var(--cb);color:var(--c)}
+.col h3 small{display:block;font:600 13px/1.3 "Source Sans 3",sans-serif;margin-top:4px;opacity:.9}
+#jos,#mar{background:none;border:0}
+.col{padding:0}
+#jos h3{background:linear-gradient(90deg,rgba(106,27,154,.16),rgba(106,27,154,.03));color:var(--roy);border:0;border-left:3px solid #d4a514;box-shadow:none;border-radius:0 8px 8px 0}
+#jos h3 small{color:var(--mute)}
+#mar h3{background:linear-gradient(90deg,rgba(47,106,163,.10),rgba(47,106,163,.02));color:var(--mar);border:0;border-left:3px solid light-dark(#bcd5ee,#3d5d80);box-shadow:none;border-radius:0 8px 8px 0}
+.col h3 .ic{width:24px;height:24px;vertical-align:-3px;margin-right:8px}
+#jos .list{border-left:3px solid var(--roy)}
+#jos .list li::before{border-color:var(--roy)}
+#jos .list li.king::before{border-color:var(--dot)}
+#mar .list{border-left:3px solid light-dark(#bcd5ee,#3d5d80)}
+#mar .list li::before{background:light-dark(#fff,#e8f1fb);border-color:var(--mar);box-shadow:0 0 0 3px light-dark(rgba(169,205,242,.45),rgba(169,205,242,.18))}
+.jesus{border:0}
+.jesus h3{background:linear-gradient(90deg,var(--roy),var(--mar));-webkit-background-clip:text;background-clip:text;color:transparent}
+.jesus{margin:26px auto 0;max-width:520px;text-align:center;padding:20px;border-radius:10px;background:linear-gradient(90deg,rgba(106,27,154,.08),rgba(47,106,163,.08))}
+.jesus h3{font-size:34px}
+.jesus p{margin:.4em 0 0;color:var(--mute);font-size:14px}
+</style>
+<section class="band era" id="two-lines"><div class="wrap">
+<h2>David's two sons: two lines to Jesus</h2>
+<p class="lede">Solomon inherited the throne; Nathan did not. Matthew follows the kings down to Joseph. Luke follows Nathan's line, read by many as Mary's: Luke 3:23 says "Joseph, the son of Heli," and Heli is often taken as Mary's father.</p>
+<div class="fork">
+ <div class="col" id="jos"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 10H5z" fill="#d4a514"/><rect x="5" y="19" width="14" height="2" rx="1" fill="#d4a514"/></svg>Joseph's line<small>Royal throne line · Matthew 1:6–16, with 4 omitted kings restored</small></h3><ol class="list" id="lj"></ol></div>
+ <div class="col" id="mar"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.6 3.9 2.1 6.6 4.2 7.8C14.1 11 12.6 13.9 12 22c-.6-8.1-2.1-11-4.2-12.2C9.9 8.6 11.4 5.9 12 2z" fill="currentColor" opacity=".9"/><circle cx="12" cy="10" r="1.6" fill="#fff"/></svg>Mary's line<small>The other line · Luke 3:23–31</small></h3><ol class="list" id="lm"></ol></div>
+</div>
+<div class="jesus"><h3>Jesus</h3><p>Born about 6–4 BC. Legal heir to David's throne through Joseph, and a blood descendant of David through Mary.</p></div>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// [name, note, flags]  k=king o=omitted by Matthew b=in both lines x=key figure; ["NOTE",title,text,tag]; ["END"]
+const E1=[["Adam","The first man","x"],["Seth","Born after Abel's death"],["Enosh"],["Cainan","Also spelled Kenan"],["Mahalalel"],["Jared"],["Enoch","Walked with God; taken up without dying"],["Methuselah","Longest recorded life: 969 years"],["Lamech"],["Noah","Built the ark; survived the Flood","x"],["EVT","The Flood",2518,"Noah was 600 years old (Genesis 7:6). His son Shem was about 98 and is born before it; Arphaxad is born 2 years after."]];
+const E2=[["Shem","Noah's son"],["Arphaxad","Born 2 years after the Flood"],["NOTE","Cainan","Luke 3:36 places a Cainan here, between Arphaxad and Shelah. He is in the Greek Old Testament (Septuagint) but not in the Hebrew text of Genesis 11. Scholars are split on whether he belongs.","Luke only"],["Shelah"],["Eber","His name is linked to the word Hebrew"],["Peleg","In his days the earth was divided (Genesis 10:25)"],["NOTE","Tower of Babel","The division in Peleg's days is traditionally read as the scattering of peoples at Babel (Genesis 11:1–9). Jewish tradition (Seder Olam) places it in the year Peleg died, about 340 years after the Flood. Eber, Reu, Serug and Nahor were alive then, and Shem and Noah too. Nimrod, a great-grandson of Noah through Ham, is named as Babel's founder (Genesis 10:8–10); he is not in this line.","About 2400–2180 BC"],["Reu"],["Serug"],["Nahor"],["Terah","Father of Abraham","x"]];
+const E3=[["Abraham","God's covenant: father of many nations","x"],["Isaac","Son of promise"],["Jacob","Renamed Israel; father of the 12 tribes"],["Judah","The royal tribe; Perez's mother was Tamar. Joseph's older brother"],["Perez"],["Hezron","Went down to Egypt with Jacob's family (Genesis 46:12)","","Kohath · both entered Egypt with Jacob"],["NOTE","Likely missing generations: Egypt","Hezron entered Egypt as a child, and Nahshon led Judah at the Exodus (Numbers 1:7). Only Ram and Amminadab stand between them, about 400 years of Israel's 430 in Egypt (Exodus 12:40). At the fathering ages of that era (often 40 or older), that span holds about 10 to 13 generations, so roughly 7 to 10 are likely missing. The Ephraim-to-Joshua list (1 Chronicles 7:20–27) shows about 9 to 10 generations over the same stretch.","Gap · about 7–10 missing"],["Ram","Called Arni in Luke"],["Amminadab","His daughter Elisheba married Aaron (Exodus 6:23)","","Amram · Aaron's father-in-law"],["Nahshon","Leader of Judah in the wilderness under Moses (Numbers 1:7)","","Moses and Aaron · Aaron's brother-in-law"],["Salmon","Married Rahab; lived around the conquest of Canaan","","Eleazar, Aaron's son · first cousins"],["EVT","The Exodus",1446,"Moses leads Israel out of Egypt, 480 years before Solomon's Temple (1 Kings 6:1). Nahshon leads Judah; the conquest of Canaan follows about 40 years later."],["Boaz","Married Ruth"],["Obed","Son of Boaz and Ruth (Ruth 4:13)"],["NOTE","Possible missing generations: Judges","Matthew lists only Boaz, Obed and Jesse between Salmon and David, and the answer depends on the date of the Exodus. Early Exodus (about 1446 BC): about 360 years from Boaz to David. At the era's average of 25 to 40 years a generation, about 6 to 11 generations would be missing, most likely 7 to 9. Late Exodus (about 1260 BC): about 175 years, so about 1 to 4 missing, or possibly none, since Boaz (Ruth 3:10) and Jesse (1 Samuel 17:12) were older fathers. Shown here between Obed and Jesse, the most likely spot. Ruth 4:18–22 gives the same 10 names from Perez to David.","Gap · early Exodus 6–11 · late Exodus 0–4"],["Jesse"],["David","King of Israel, about 1010–970 BC","kx"]];
+const J=[["Solomon","Mother: Bathsheba. Ruled all Israel","k"],["Rehoboam","Kingdom split about 930 BC; ruled Judah only","k"],["Abijah","","k"],["Asa","","k"],["Jehoshaphat","","k"],["Joram","Matthew goes straight from Joram to Uzziah","k"],["Ahaziah","Son of Joram; ruled 1 year. Killed in Jehu's revolt","ko"],["NOTE","Athaliah","A woman, and from the other kingdom: daughter of King Ahab of Israel (north), married into Judah's royal family. After her son Ahaziah was killed, she murdered the royal heirs and seized the throne. Not part of David's line. Overthrown and executed when Joash was crowned (2 Kings 11).","Queen · ruled about 6 years"],["Joash","Son of Ahaziah; hidden as a baby from Athaliah, crowned at 7","ko"],["Amaziah","Son of Joash; father of Uzziah","ko"],["Uzziah","Son of Amaziah","k"],["Jotham","","k"],["Ahaz","","k"],["Hezekiah","","k"],["Manasseh","","k"],["Amon","","k"],["Josiah","","k"],["Jehoiakim","Son of Josiah; ruled 11 years (about 609–598 BC). Made king by Egypt, later Babylon's vassal; burned Jeremiah's scroll. Matthew 1:11 reads \"Josiah begot Jeconiah and his brothers\"","ko"],["Jeconiah","Son of Jehoiakim; ruled 3 months; taken to Babylon in 597 BC","k"],
+["EVT","David's throne → Babylon",586,"Babylon rules Judah. First deportation 605 BC; Jeconiah taken 597; Jerusalem and the Temple destroyed 586. Zedekiah, the last king, is not in this line. No descendant of David sits on the throne again."],
+["NOTE","Shealtiel's father: Jeconiah or Neri?","Matthew 1:12 names Jeconiah; Luke 3:27 names Neri, of Nathan's line. God declared Jeconiah \"childless\" as far as the throne: none of his descendants would rule (Jeremiah 22:30). A possibility: Jeconiah's line failed, and Shealtiel was Neri's son by blood, raised up as Jeconiah's legal heir through a levirate-type marriage or adoption. That would put Shealtiel in both lines. Note: 1 Chronicles 3:17 lists Shealtiel among Jeconiah's sons, which other scholars read as a direct blood link.","Possibility"],["Shealtiel","Born in captivity in Babylon","b"],["Zerubbabel","Governor of Judah under Persia, about 520 BC; rebuilt the Temple. Never king","b"],["EVT","Babylon → Medo-Persia",539,"Cyrus of Persia takes Babylon (Daniel 5). His decree in 538 lets the Jews return; Zerubbabel leads them and rebuilds the Temple (Ezra 1–6)."],["NOTE","Zerubbabel's father: Shealtiel or Pedaiah?","Matthew, Luke, Ezra 3:2 and Haggai 1:1 call him the son of Shealtiel; 1 Chronicles 3:19 calls him the son of Pedaiah, Shealtiel's brother. A possibility: Shealtiel died without a son, and Pedaiah fathered Zerubbabel for him by levirate marriage (Deuteronomy 25:5–6), making him Shealtiel's legal son. From Zerubbabel the lines part: Matthew through Abiud, Luke through Rhesa. Neither is among Zerubbabel's sons in 1 Chronicles 3:19–20; Rhesa may be an Aramaic title meaning prince rather than a name.","Possibility"],["NOTE","Likely missing generations","From Abiud to Jacob, Matthew lists 9 names for about 500 years (about 520–20 BC), roughly 50 years a generation. Luke has about 18 names over the same span. Matthew probably skipped around 6 to 9 generations here. No surviving record names them; Abiud is not among Zerubbabel's sons in 1 Chronicles 3:19–20.","Gap"],["Abiud"],["EVT","Persia → Greece",332,"Alexander the Great conquers the Persian Empire and takes Judea. After his death in 323, Judea passes between the Ptolemies of Egypt and the Seleucids of Syria."],["Eliakim"],["Azor"],["Zadok"],["Achim"],["Eliud"],["Eleazar"],["Matthan"],["EVT","Greece → Rome",63,"The Roman general Pompey takes Jerusalem. Before this, the Maccabean revolt (167–164 BC) had won about a century of Jewish rule under the Hasmoneans. Herod rules as Rome's king of Judea from 37 BC."],["Jacob","Joseph's father"],["Joseph","Carpenter; legal heir of David"]];
+const M=[["Nathan","Mother: Bathsheba. Never king"],["Mattathah"],["Menan"],["Melea"],["Eliakim"],["Jonan"],["Joseph"],["Judah"],["Simeon"],["Levi"],["Matthat"],["Jorim"],["Eliezer"],["Jose"],["Er"],["Elmodam"],["Cosam"],["Addi"],["Melchi"],["Neri","Luke lists him as Shealtiel's father"],["Shealtiel","","b"],["EVT","David's throne → Babylon",586,"Babylon rules Judah. First deportation 605 BC; Jeconiah taken 597; Jerusalem and the Temple destroyed 586. Zedekiah, the last king, is not in this line. No descendant of David sits on the throne again."],["Zerubbabel","","b"],["NOTE","Shared with Joseph's line","Shealtiel and Zerubbabel are most likely the same men in both lists. See the notes in Joseph's line on how Neri's son could also be Jeconiah's heir, and on Zerubbabel's father.",""],["Rhesa","Possibly a title (prince) rather than a name"],["EVT","Babylon → Medo-Persia",539,"Cyrus of Persia takes Babylon (Daniel 5). His decree in 538 lets the Jews return; Zerubbabel leads them and rebuilds the Temple (Ezra 1–6)."],["Joannas"],["Judah"],["Joseph"],["Semei"],["Mattathiah"],["Maath"],["Naggai"],["EVT","Persia → Greece",332,"Alexander the Great conquers the Persian Empire and takes Judea. After his death in 323, Judea passes between the Ptolemies of Egypt and the Seleucids of Syria."],["Esli"],["Nahum"],["Amos"],["Mattathiah"],["Joseph"],["Janna"],["Melchi"],["Levi"],["Matthat"],["EVT","Greece → Rome",63,"The Roman general Pompey takes Jerusalem. Before this, the Maccabean revolt (167–164 BC) had won about a century of Jewish rule under the Hasmoneans. Herod rules as Rome's king of Judea from 37 BC."],["Heli","Often taken as Mary's father"],["Mary","Mother of Jesus"]];
+
+const lerp=(a,b,n)=>Array.from({length:n},(_,k)=>Math.round((a+(b-a)*k/(n-1))/5)*5);
+const Y={l1:[4174,4044,3939,3849,3779,3714,3552,3487,3300,3118],
+l2:[2616,2516,2481,2451,2417,2387,2355,2325,2296],
+l3:[2166,2066,2006,1918,1890,1876,1595,1560,1525,1470,1400,1340,1100,1040],
+lj:[990,972,950,930,905,880,863,842,821,808,775,755,740,709,664,648,634,615,595,570,...lerp(340,60,9),30],
+lm:[...lerp(985,625,20),595,570,...lerp(545,50,18),20]};
+const NY={"Athaliah":841};
+const yr=v=>v?`<span class="yr">${v}</span>`:'';
+const list=(id,a,start)=>{let i=start,p=0;const ys=Y[id];document.getElementById(id).innerHTML=a.map(([n,s,f='',y],idx)=>{
+ if(n==="NOTE"){const[,t,x,g]=a[idx];return `<li class="fn">${yr(NY[t])}<details><summary><b>${esc(t)}</b>${g?`<span class="tag tq">${esc(g)}</span>`:''}</summary><p>${esc(x)}</p></details></li>`}
+ if(n==="EVT"){const[,t,y,x]=a[idx];return `<li class="evt">${yr(y)}<span class="et">${esc(t)}</span><span class="ed">${y} BC</span><span class="note">${esc(x)}</span></li>`}
+ if(n==="END")return `<li class="end">${yr(586)}<details><summary><b>The throne ends</b><span class="tag te">586 BC</span></summary><p>597 BC: Babylon takes Jeconiah captive. His uncle Zedekiah (not in this line) is made a puppet king.<br>586 BC: Zedekiah rebels; Babylon destroys Jerusalem and the Temple. No descendant of David sits on the throne again.</p></details></li>`;
+ i++;const c=[f.includes('k')?'king':'',f.includes('x')?'key':'',f.includes('o')?'om':''].join(' ').trim();
+ return `<li class="${c}">${yr(ys[p++])}<span class="n">${i}</span><b>${esc(n)}</b>${f.includes('k')?'<span class="tag tk">King</span>':''}${f.includes('o')?'<span class="tag to">Not in Matthew · direct bloodline</span>':''}${f.includes('b')?'<span class="tag tb">In both lines</span>':''}${s?`<span class="note">${esc(s)}</span>`:''}${y?`<span class="sync">Same generation as <b>${esc(y)}</b></span>`:''}</li>`}).join('')};
+list('l1',E1,0);list('l2',E2,10);list('l3',E3,19);list('lj',J,33);list('lm',M,33);
+
+const T={desc:'no-desc',sync:'no-sync',tags:'no-tags',notes:'no-notes',evt:'no-evt'};
+let st={};try{st=JSON.parse(localStorage.getItem('lineage-view')||'{}')}catch(e){}
+const apply=()=>{for(const k in T){const on=st[k]!==false;document.getElementById('t-'+k).checked=on;document.body.classList.toggle(T[k],!on)}try{localStorage.setItem('lineage-view',JSON.stringify(st))}catch(e){}};
+for(const k in T)document.getElementById('t-'+k).addEventListener('change',e=>{st[k]=e.target.checked;apply()});
+document.getElementById('v-names').addEventListener('click',()=>{for(const k in T)st[k]=false;apply()});
+document.getElementById('v-all').addEventListener('click',()=>{for(const k in T)st[k]=true;apply()});
+const openAll=v=>{for(const d of document.querySelectorAll('.list details'))d.open=v};
+document.getElementById('x-open').addEventListener('click',()=>{st.notes=true;apply();openAll(true)});
+document.getElementById('x-close').addEventListener('click',()=>openAll(false));
+apply();
+}
+</script>
+</body></html>

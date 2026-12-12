@@ -1,26 +1,119 @@
 @import "tailwindcss";
 
+/*
+  Color tokens. light-dark(LIGHT, DARK) picks a value from the visitor's
+  light or dark mode setting, so one set of tokens covers both.
+*/
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #121417);
+  --ink: light-dark(#1b1b1f, #ecebe6);
+  --mute: light-dark(#5e5d66, #a6a5ac);
+  --line: light-dark(#dedad2, #34373d);
+  --soft: light-dark(#f4f3f0, #1d1f23);
+
+  /* Era colors (text) and their pale backgrounds (b) */
+  --e1: light-dark(#2c5a80, #8cbbe0);
+  --e1b: light-dark(#e7eff6, #1b2733);
+  --e2: light-dark(#8a5e0e, #e0b45e);
+  --e2b: light-dark(#f7efdd, #2b2416);
+  --e3: light-dark(#57468a, #b6a8e6);
+  --e3b: light-dark(#eeeaf7, #221f31);
+
+  /* Joseph's royal line, Mary's line, kings */
+  --roy: light-dark(#6a1b9a, #cf9cf2);
+  --royb: light-dark(#f2e7f9, #281a33);
+  --mar: light-dark(#2f6aa3, #a9cdf2);
+  --marb: light-dark(#eef5fc, #172331);
+  --dot: light-dark(#d4a514, #f2c63c);
+  --gold: light-dark(#9a7206, #e8c45a);
+  --goldb: light-dark(#fbf1cf, #332a10);
+
+  /* Smaller pieces used by single components */
+  --king-ring: light-dark(#fff3c4, #4a3a0c);
+  --crown: #d4a514;
+  --mar-line: light-dark(#bcd5ee, #3d5d80);
+  --mar-dot: light-dark(#fff, #e8f1fb);
+  --mar-glow: light-dark(rgba(169, 205, 242, 0.45), rgba(169, 205, 242, 0.18));
+  --tag-quiet: light-dark(#ecebe7, #2a2c31);
+  --event-band: light-dark(rgba(27, 27, 31, 0.07), rgba(236, 235, 230, 0.08));
 }
 
+/* Lets a future theme switch force one mode */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/*
+  Register the tokens with Tailwind, so classes like text-mute,
+  bg-soft, border-line and text-roy work.
+*/
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-e1: var(--e1);
+  --color-e1b: var(--e1b);
+  --color-e2: var(--e2);
+  --color-e2b: var(--e2b);
+  --color-e3: var(--e3);
+  --color-e3b: var(--e3b);
+  --color-roy: var(--roy);
+  --color-royb: var(--royb);
+  --color-mar: var(--mar);
+  --color-marb: var(--marb);
+  --color-dot: var(--dot);
+  --color-gold: var(--gold);
+  --color-goldb: var(--goldb);
+
+  --font-sans: var(--font-source-sans), system-ui, sans-serif;
+  --font-display: var(--font-marcellus), Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/*
+  View toggles. ViewToggles writes the hidden parts to <html data-hide="...">,
+  and these variants let a component say "hide me when X is off",
+  e.g. className="hide-desc:hidden".
+*/
+@custom-variant hide-desc (:root[data-hide~="desc"] &);
+@custom-variant hide-sync (:root[data-hide~="sync"] &);
+@custom-variant hide-tags (:root[data-hide~="tags"] &);
+@custom-variant hide-notes (:root[data-hide~="notes"] &);
+@custom-variant hide-evt (:root[data-hide~="evt"] &);
+
+@layer base {
+  * {
+    min-width: 0;
+  }
+  html {
+    scroll-padding-top: 20px;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.05;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
